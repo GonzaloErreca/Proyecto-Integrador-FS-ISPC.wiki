@@ -9,7 +9,7 @@ _**Fecha**_
 
 ## Sprint Review
 
-Definimos la estructura del proyecto, las User Stories y tasks, Realizamos 4 encuentros virtuales 2 veces por semana para realizar todas las tareas y, debido a esto, no vimos la necesidad de activar las discussions en Github.
+Definimos la estructura del proyecto, las User Stories y tasks, Realizamos 4 encuentros virtuales  para realizar todas las tareas y.
 
 ***
 # **Sprint 1**
