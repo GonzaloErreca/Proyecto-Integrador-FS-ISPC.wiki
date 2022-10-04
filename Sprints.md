@@ -7,9 +7,20 @@ _**Fecha**_
 
 ## Requerimientos
 
+* Registrar la Especificación de Requerimientos mediante la [documentación IEEE830] (subirlo en una carpeta de GitHub en la rama main).
+* Crear Project estilo Kanban con incorporación de Historias de Usuarios, tareas, e incidencias.
+* Idea de mapa del Sitio
+* En GitHub dentro de PROJECT Crear/Actualizar la descripción y el tablero Kanban con el product Backlog - TO-DO In progress y Done.
+* En sección ISSUES dar de alta todas las Historias de Usuarios (US) con nomenclatura #US01 #TK01 y asignarlas a un SPRINT (Milestones).
+* Crear la landing Page y subirla al repo grupal, con GIT, en una rama por desarrollador para que cada uno tenga una copia.
+
+
 ## Sprint Review
 
-Definimos la estructura del proyecto, las User Stories y tasks, Realizamos 4 encuentros virtuales  para realizar todas las tareas correspondientes al Sprint 0.
+Se definió la estructura del proyecto, las User Stories y tasks, Realizamos 4 encuentros virtuales para realizar todas las tareas correspondientes al Sprint 0, también la estructura básica de la main page.
+En la retrospectiva las cosas que se destacaron por todos como positivas fueron la buena planificación inicial, la formación del grupo y la definición del proyecto en acuerdo, como puntos a mejorar se habló de la delegación de tareas, en la participación desigual y la necesidad de que todo el equipo aporte al trabajo; se definió como plan de acción para el próximo sprint crear un cronograma de trabajo más intenso (con más reuniones virtuales para que la mayor cantidad de compañeros puedan participar)
+
+https://ideaboardz.com/for/Spring%200/4667187
 
 ***
 # **Sprint 1**
