@@ -11,5 +11,14 @@
 
 ## segunda reunión
 
-## tercera reunión
+* Se consiguieron los logos empresariales
+* Se definieron las US y TK 
+* Se volvió a modificar el documento de especificaciones (las US y TK, así como el resumen del sprint 0)
+
+## tercera reunión (4/10)
+
+* Se hizo la retrospective del Sprint 0
+* Se definió el mapa del sitio
+* Se debatió sobre la implementación de los estilos a la página
+* Se va a utilizar una aplicación (tentativamente Figma) para maquetar la página antes de comenzar las tareas del Sprint 1 
 
