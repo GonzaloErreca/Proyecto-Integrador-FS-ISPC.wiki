@@ -17,7 +17,7 @@ _**Fecha**_
 
 ## Sprint Review
 
-Se definieron los requerimientos del proyecto en la documentación IEEE830, se plantearon las Historias de Usuarios(User Stories-US) y a partir de ellas las tareas (Tasks-TK). Elaboramos el Mapa del Sitio y realizamos 3 encuentros virtuales para realizar todas las tareas correspondientes al Sprint 0, también la estructura básica de la main page.
+Se definieron los requerimientos del proyecto en la documentación IEEE830, se plantearon las Historias de Usuario(User Stories-US) y a partir de ellas se definieron las tareas (Tasks-TK) a desarrollar en los próximos sprints. Elaboramos el Mapa del Sitio y realizamos 3 encuentros virtuales para realizar todas las tareas correspondientes al Sprint 0, también la estructura básica de la main page.
 En la retrospectiva las cosas que se destacaron por todos como positivas fueron la buena planificación inicial, la formación del grupo y la definición del proyecto en acuerdo, como puntos a mejorar se habló de la delegación de tareas, en la participación desigual y la necesidad de que todo el equipo aporte al trabajo; se definió como plan de acción para el próximo sprint crear un cronograma de trabajo más intenso (con más reuniones virtuales para que la mayor cantidad de compañeros puedan participar)
 
 https://ideaboardz.com/for/Spring%200/4667187
