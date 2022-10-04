@@ -9,7 +9,7 @@ _**Fecha**_
 
 ## Sprint Review
 
-Definimos la estructura del proyecto, las User Stories y tasks, Realizamos 4 encuentros virtuales  para realizar todas las tareas y.
+Definimos la estructura del proyecto, las User Stories y tasks, Realizamos 4 encuentros virtuales  para realizar todas las tareas correspondientes al Sprint 0.
 
 ***
 # **Sprint 1**
