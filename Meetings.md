@@ -20,5 +20,5 @@
 * Se hizo la retrospective del Sprint 0
 * Se definió el mapa del sitio
 * Se debatió sobre la implementación de los estilos a la página
-* Se va a utilizar una aplicación (tentativamente Figma) para maquetar la página antes de comenzar las tareas del Sprint 1 
+* Se va a utilizar una aplicación (tentativamente Figma o Adobe XD) para maquetar la página antes de comenzar las tareas del Sprint 1 
 
