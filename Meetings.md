@@ -9,7 +9,7 @@
 * Se crearon los Milestones y las labels para User Stories y Tasks
 
 
-## segunda reunión
+## segunda reunión (27/09)
 
 * Se consiguieron los logos empresariales
 * Se definieron las US y TK 
