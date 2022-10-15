@@ -1,12 +1,13 @@
-**Maqueta:** https://www.figma.com/file/FbxnySV8kEaMidDBNGGOJ6/LED?node-id=9%3A55
+### **Maqueta:** 
+https://www.figma.com/file/FbxnySV8kEaMidDBNGGOJ6/LED?node-id=9%3A55
 
-**Tipografías:**
+### **Tipografías:**
 
-Tipografía títulos: Arial Rounded MT Bold
+**Tipografía títulos:** Arial Rounded MT Bold
 
-Tipografía escrito: Varela Round
+**Tipografía escrito:** Varela Round
 
-**Colores:**
+###  **Colores:**
 
 **Celeste principal:** #38C4E7
 
