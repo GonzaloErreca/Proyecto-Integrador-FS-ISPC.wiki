@@ -1,7 +1,6 @@
 ## **InstaLED**
 ### _Integrantes_:
 * ERRECA, Gonzalo
-* GARZÓN, Emilia
 * MARTÍN, Florencia Lucía
 * MOTOSONO PEREDA, Tsue Ivonne
 * MOYANO, Nahuel
