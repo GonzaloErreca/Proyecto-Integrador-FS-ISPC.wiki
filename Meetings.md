@@ -22,3 +22,6 @@
 * Se debatió sobre la implementación de los estilos a la página
 * Se va a utilizar una aplicación (tentativamente Figma o Adobe XD) para maquetar la página antes de comenzar las tareas del Sprint 1 
 
+# Sprint 1
+
+## reunión
