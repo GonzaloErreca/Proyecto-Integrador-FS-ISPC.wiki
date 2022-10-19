@@ -9,3 +9,5 @@ https://ideaboardz.com/for/Spring%200/4667187
 
 # Retrospectiva del Sprint 1
 
+
+https://ideaboardz.com/for/Sprint%201/4691368
