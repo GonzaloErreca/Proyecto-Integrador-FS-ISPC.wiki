@@ -35,8 +35,8 @@
 
 * Se tuvo que hacer uso de la arquitectura de software MVC, por lo que se crearon las carpetas de model, views y controller.
 * Cada integrante subió código a su rama sobre la Task que se le asignó.
-* Se empezó a diseñar el DER.
 
 ## tercera reunión (19/10)
 
 * Se hizo la retrospective del Sprint 1.
+* Se empezó a modelar la base de datos y el diagrama de entidad y relación.
