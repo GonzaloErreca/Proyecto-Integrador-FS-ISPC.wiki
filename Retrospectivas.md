@@ -4,3 +4,8 @@ Para nuestra sorpresa la creación e inscripción del grupo salió muy bien, fue
 _ Herramienta utilizada: IdeaBoardz _
 ![image](https://user-images.githubusercontent.com/99552910/193947785-1fa6ff54-54c8-4e44-80fd-41aa5563f004.png)
 https://ideaboardz.com/for/Spring%200/4667187
+
+
+
+# Retrospectiva del Sprint 1
+
