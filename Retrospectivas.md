@@ -11,4 +11,7 @@ https://ideaboardz.com/for/Spring%200/4667187
 Este Sprint se notaron las diferencias entre los compañeros con mas conocimiento y los que recién están comenzando, rescatamos el apoyo y la ayuda por parte de los que más saben, y que a pesar de los horarios y situaciones particulares, pudimos sostener reuniones aunque nunca todo el equipo; tuvimos dos compañeras que dejaron el proyecto y la cursada por causas personales.
 Estamos todos de acuerdo en seguir intentando llevar a cabo las reuniones con el grupo completo, y la necesidad de planificar mejor las tareas y los tiempos, ya que estimamos mal el tiempo que iba a llevar las tareas a los miembros con menos experiencia. El plan de acción es similar al del Sprint 0, ya que se nos presentaron las mismas dificultades para llevar a cabo las reuniones en las que idealmente debería estar todo el grupo presente. 
 
+
+
+![Sprint1](https://user-images.githubusercontent.com/70243799/196836019-898d97a4-0eba-4f70-bb6f-4cdec94c00e0.png)
 https://ideaboardz.com/for/Sprint%201/4691368
