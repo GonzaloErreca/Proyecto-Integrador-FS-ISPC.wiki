@@ -40,5 +40,5 @@
 * Se hizo la retrospective del Sprint 1.
 * Se empezó a modelar la base de datos y el diagrama de entidad y relación.
 
-## tercera reunión (20/10)
+## cuarta reunión (20/10)
 * Debimos hacer un reset -HARD debido a incompatibilidades o errores de la main con las branches, y fue la solución que  encontramos para salvar el problema.
