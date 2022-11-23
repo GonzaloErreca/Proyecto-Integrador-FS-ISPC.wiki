@@ -44,4 +44,11 @@
 * Se tuvo que hacer uso del comando git reset --hard HEAD debido a incompatibilidades o errores de la main con las branches, y fue la solución que  encontramos para salvar el problema.
 * Cada integrante tuvo que clonar el repositorio actualizado.
 * Cada uno eliminó y creó nuevamente su branch para empezar de 0.
-* 
+
+
+#Sprint 2
+
+## primera reunion (21/10)
+
+## segunda reunion
+
