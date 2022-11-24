@@ -54,6 +54,10 @@
 * Utilizando la herramienta MySQL Workbench se crearon las tablas.
 * Se realizó el Diagrama de Clases con la herramienta online diagrams.net
 
-## segunda reunión (23/11)
+## segunda reunión (19/11)
+* Se tuvo problemas con git y github de nuevo.
+* Cada uno de los integrantes volvió a subir su código a sus respectivas ramas y luego se hizo merge al main. 
+
+## tercera reunión (23/11)
 * Se grabó el video explicando nuestro software a la plataforma de Youtube (https://www.youtube.com/watch?v=j04n90Jy8I0)
 * Se actualizó la documentación de requerimientos de software(IEEE 830).
