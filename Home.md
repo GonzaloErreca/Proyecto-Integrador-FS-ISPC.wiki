@@ -3,7 +3,6 @@
 * ERRECA, Gonzalo
 * MARTÍN, Florencia Lucía
 * MOTOSONO PEREDA, Tsue Ivonne
-* MOYANO, Nahuel
 * ORREGO ZAPATA, Mónica Soledad
 * POLONI, Mauro Joaquín
 * SÁNCHEZ, Hernán
