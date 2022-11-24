@@ -15,3 +15,8 @@ Estamos todos de acuerdo en seguir intentando llevar a cabo las reuniones con el
 
 ![Sprint1](https://user-images.githubusercontent.com/70243799/196836019-898d97a4-0eba-4f70-bb6f-4cdec94c00e0.png)
 https://ideaboardz.com/for/Sprint%201/4691368
+
+
+
+# Retrospectiva del Sprint 2
+Tuvimos muchos inconvenientes con el control de versiones del repositorio, pisamos y perdimos parte del proyecto y lo comenzamos de nuevo, tuvimos problemas para adaptar el mvc con la parte de backend y terminamos cambiando la estructura de lo que se nos pedia en la consigna en pos de que el proyecto funcione. Por diferentes motivos, los problemas para coordinar con los compañeros durante este Sprint fueron mas notorios que en los sprints anteriores y eso se notó en el resultado final. Queda mucho para mejorar. 
