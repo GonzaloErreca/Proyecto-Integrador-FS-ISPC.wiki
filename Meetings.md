@@ -2,7 +2,7 @@
 
 ## primera reunión (21/09)
 
-* Revisión de documentación de requerimientos de software.
+* Revisión de documentación de requerimientos de software (IEEE 830).
 * Asignación de tareas para la próxima reunión (22/09).
 * Definición del mapa del sitio.
 * Se plantearon posibles US.
@@ -48,7 +48,12 @@
 
 # Sprint 2
 
-## primera reunion (21/10)
+## primera reunión (21/10)
+* Se obtuvo algunos datos de los productos que la empresa Installed vende y usa en sus proyectos.
+* Se creó el Diagrama de Entidad-Relación.
+* Utilizando la herramienta MySQL Workbench se crearon las tablas.
+* Se realizó el Diagrama de Clases con la herramienta online diagrams.net
 
-## segunda reunion
-
+## segunda reunión (23/11)
+* Se grabó el video explicando nuestro software a la plataforma de Youtube (https://www.youtube.com/watch?v=j04n90Jy8I0)
+* Se actualizó la documentación de requerimientos de software(IEEE 830).
