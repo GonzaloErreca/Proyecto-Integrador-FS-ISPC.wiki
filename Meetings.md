@@ -46,7 +46,7 @@
 * Cada uno eliminó y creó nuevamente su branch para empezar de 0.
 
 
-#Sprint 2
+# Sprint 2
 
 ## primera reunion (21/10)
 
